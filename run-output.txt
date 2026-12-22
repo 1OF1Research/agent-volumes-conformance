@@ -1,0 +1,23 @@
+PASS digest-vectors/single-file-minimal: sha256:f7e51421b3759bf543486409eed53c8eb4b3a06b840c21b1a72269c835c7f9d1
+PASS digest-vectors/lexicographic-path-order: sha256:193847dcdd04ffbf2a26185b54406001b52b8e6e2ce3102b638534fccbfd5c1c
+PASS digest-vectors/executable-bit-preserved: sha256:ae0d7f0da8f1ac127af0abd7ff409db01f7eef202c09f7b7d8ce051b81dea55f
+PASS digest-vectors/empty-file-content: sha256:9df98c2ebc1150e8de1da65f92d243f2bcfd30e4f013c30fe2ef95f10bc28190
+PASS digest-vectors/utf8-byte-length: sha256:2739cda93a5d9e9ef1440e4388c90a7909b53900115ea53989725d493950e2d0
+PASS digest-vectors/line-ending-preserved: sha256:e7fedb3fc99b259f6f8bb1a3dc2ee2714beb3009579e177e8a0ea4a0f0b6ba3f
+PASS digest-vectors/mixed-executable-order: sha256:d79cb68b4fadba6e2063bc1106fe3b401ba7f9fc68a234186f8c50cc5803f345
+PASS digest-vectors/generated-file-included: sha256:c99c5bb81b8f614ef3118143eb6f32941f35da2d45ee3a4ca3e93ba119f5bbe8
+PASS digest-vectors/binary-byte-content: sha256:cb1cdaee35844f18e8313f5213e1826186c3694a6aebc1c67bcdc12a7c5218ca
+PASS digest-invalid-cases/absolute-path-rejected: refused as invalid-path
+PASS digest-invalid-cases/parent-segment-rejected: refused as invalid-path
+PASS digest-invalid-cases/duplicate-normalized-path-rejected: refused as duplicate-path
+PASS digest-invalid-cases/dot-segment-rejected: refused as invalid-path
+PASS digest-invalid-cases/symlink-entry-rejected: refused as non-regular-file
+PASS tar-archive-profile-cases/valid-regular-files: accepted as valid
+PASS tar-archive-profile-cases/absolute-path-rejected: refused as invalid-archive-path
+PASS tar-archive-profile-cases/parent-traversal-rejected: refused as invalid-archive-path
+PASS tar-archive-profile-cases/dot-path-rejected: refused as invalid-archive-path
+PASS tar-archive-profile-cases/explicit-dot-segment-rejected: refused as invalid-archive-path
+PASS tar-archive-profile-cases/duplicate-normalized-path-rejected: refused as duplicate-archive-path
+PASS tar-archive-profile-cases/normalization-induced-duplicate-rejected: refused as duplicate-archive-path
+PASS tar-archive-profile-cases/symlink-entry-rejected: refused as non-regular-archive-entry
+TOTAL 22 PASSED 22 FAILED 0

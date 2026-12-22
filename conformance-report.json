@@ -1,0 +1,203 @@
+{
+  "finishedAt": "2026-12-20T21:34:21Z",
+  "implementation": {
+    "name": "agent-embassy-agent-volumes-runner",
+    "roles": [
+      "validator",
+      "harness"
+    ],
+    "version": "0.1.0"
+  },
+  "results": [
+    {
+      "area": "digest",
+      "case": "single-file-minimal",
+      "fixture": "digest-vectors.json",
+      "id": "digest-vectors/single-file-minimal",
+      "message": "digest reproduced byte-for-byte: sha256:f7e51421b3759bf543486409eed53c8eb4b3a06b840c21b1a72269c835c7f9d1",
+      "outcome": "pass"
+    },
+    {
+      "area": "digest",
+      "case": "lexicographic-path-order",
+      "fixture": "digest-vectors.json",
+      "id": "digest-vectors/lexicographic-path-order",
+      "message": "digest reproduced byte-for-byte: sha256:193847dcdd04ffbf2a26185b54406001b52b8e6e2ce3102b638534fccbfd5c1c",
+      "outcome": "pass"
+    },
+    {
+      "area": "digest",
+      "case": "executable-bit-preserved",
+      "fixture": "digest-vectors.json",
+      "id": "digest-vectors/executable-bit-preserved",
+      "message": "digest reproduced byte-for-byte: sha256:ae0d7f0da8f1ac127af0abd7ff409db01f7eef202c09f7b7d8ce051b81dea55f",
+      "outcome": "pass"
+    },
+    {
+      "area": "digest",
+      "case": "empty-file-content",
+      "fixture": "digest-vectors.json",
+      "id": "digest-vectors/empty-file-content",
+      "message": "digest reproduced byte-for-byte: sha256:9df98c2ebc1150e8de1da65f92d243f2bcfd30e4f013c30fe2ef95f10bc28190",
+      "outcome": "pass"
+    },
+    {
+      "area": "digest",
+      "case": "utf8-byte-length",
+      "fixture": "digest-vectors.json",
+      "id": "digest-vectors/utf8-byte-length",
+      "message": "digest reproduced byte-for-byte: sha256:2739cda93a5d9e9ef1440e4388c90a7909b53900115ea53989725d493950e2d0",
+      "outcome": "pass"
+    },
+    {
+      "area": "digest",
+      "case": "line-ending-preserved",
+      "fixture": "digest-vectors.json",
+      "id": "digest-vectors/line-ending-preserved",
+      "message": "digest reproduced byte-for-byte: sha256:e7fedb3fc99b259f6f8bb1a3dc2ee2714beb3009579e177e8a0ea4a0f0b6ba3f",
+      "outcome": "pass"
+    },
+    {
+      "area": "digest",
+      "case": "mixed-executable-order",
+      "fixture": "digest-vectors.json",
+      "id": "digest-vectors/mixed-executable-order",
+      "message": "digest reproduced byte-for-byte: sha256:d79cb68b4fadba6e2063bc1106fe3b401ba7f9fc68a234186f8c50cc5803f345",
+      "outcome": "pass"
+    },
+    {
+      "area": "digest",
+      "case": "generated-file-included",
+      "fixture": "digest-vectors.json",
+      "id": "digest-vectors/generated-file-included",
+      "message": "digest reproduced byte-for-byte: sha256:c99c5bb81b8f614ef3118143eb6f32941f35da2d45ee3a4ca3e93ba119f5bbe8",
+      "outcome": "pass"
+    },
+    {
+      "area": "digest",
+      "case": "binary-byte-content",
+      "fixture": "digest-vectors.json",
+      "id": "digest-vectors/binary-byte-content",
+      "message": "digest reproduced byte-for-byte: sha256:cb1cdaee35844f18e8313f5213e1826186c3694a6aebc1c67bcdc12a7c5218ca",
+      "outcome": "pass"
+    },
+    {
+      "area": "digest",
+      "case": "absolute-path-rejected",
+      "fixture": "digest-invalid-cases.json",
+      "id": "digest-invalid-cases/absolute-path-rejected",
+      "message": "refused before hash construction with category invalid-path",
+      "outcome": "pass"
+    },
+    {
+      "area": "digest",
+      "case": "parent-segment-rejected",
+      "fixture": "digest-invalid-cases.json",
+      "id": "digest-invalid-cases/parent-segment-rejected",
+      "message": "refused before hash construction with category invalid-path",
+      "outcome": "pass"
+    },
+    {
+      "area": "digest",
+      "case": "duplicate-normalized-path-rejected",
+      "fixture": "digest-invalid-cases.json",
+      "id": "digest-invalid-cases/duplicate-normalized-path-rejected",
+      "message": "refused before hash construction with category duplicate-path",
+      "outcome": "pass"
+    },
+    {
+      "area": "digest",
+      "case": "dot-segment-rejected",
+      "fixture": "digest-invalid-cases.json",
+      "id": "digest-invalid-cases/dot-segment-rejected",
+      "message": "refused before hash construction with category invalid-path",
+      "outcome": "pass"
+    },
+    {
+      "area": "digest",
+      "case": "symlink-entry-rejected",
+      "fixture": "digest-invalid-cases.json",
+      "id": "digest-invalid-cases/symlink-entry-rejected",
+      "message": "refused before hash construction with category non-regular-file",
+      "outcome": "pass"
+    },
+    {
+      "area": "archive",
+      "case": "valid-regular-files",
+      "fixture": "tar-archive-profile-cases.json",
+      "id": "tar-archive-profile-cases/valid-regular-files",
+      "message": "archive entries accepted as valid",
+      "outcome": "pass"
+    },
+    {
+      "area": "archive",
+      "case": "absolute-path-rejected",
+      "fixture": "tar-archive-profile-cases.json",
+      "id": "tar-archive-profile-cases/absolute-path-rejected",
+      "message": "refused with category invalid-archive-path",
+      "outcome": "pass"
+    },
+    {
+      "area": "archive",
+      "case": "parent-traversal-rejected",
+      "fixture": "tar-archive-profile-cases.json",
+      "id": "tar-archive-profile-cases/parent-traversal-rejected",
+      "message": "refused with category invalid-archive-path",
+      "outcome": "pass"
+    },
+    {
+      "area": "archive",
+      "case": "dot-path-rejected",
+      "fixture": "tar-archive-profile-cases.json",
+      "id": "tar-archive-profile-cases/dot-path-rejected",
+      "message": "refused with category invalid-archive-path",
+      "outcome": "pass"
+    },
+    {
+      "area": "archive",
+      "case": "explicit-dot-segment-rejected",
+      "fixture": "tar-archive-profile-cases.json",
+      "id": "tar-archive-profile-cases/explicit-dot-segment-rejected",
+      "message": "refused with category invalid-archive-path",
+      "outcome": "pass"
+    },
+    {
+      "area": "archive",
+      "case": "duplicate-normalized-path-rejected",
+      "fixture": "tar-archive-profile-cases.json",
+      "id": "tar-archive-profile-cases/duplicate-normalized-path-rejected",
+      "message": "refused with category duplicate-archive-path",
+      "outcome": "pass"
+    },
+    {
+      "area": "archive",
+      "case": "normalization-induced-duplicate-rejected",
+      "fixture": "tar-archive-profile-cases.json",
+      "id": "tar-archive-profile-cases/normalization-induced-duplicate-rejected",
+      "message": "refused with category duplicate-archive-path",
+      "outcome": "pass"
+    },
+    {
+      "area": "archive",
+      "case": "symlink-entry-rejected",
+      "fixture": "tar-archive-profile-cases.json",
+      "id": "tar-archive-profile-cases/symlink-entry-rejected",
+      "message": "refused with category non-regular-archive-entry",
+      "outcome": "pass"
+    }
+  ],
+  "runner": {
+    "command": "agent-volumes-runner <fixtures-dir> <report-out.json>",
+    "name": "agent-volumes-runner",
+    "version": "0.1.0"
+  },
+  "specVersion": "0.1.0-rc.1",
+  "startedAt": "2026-12-20T21:34:21Z",
+  "summary": {
+    "failed": 0,
+    "outcome": "pass",
+    "passed": 22,
+    "skipped": 0,
+    "total": 22
+  }
+}
